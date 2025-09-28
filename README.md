@@ -60,6 +60,13 @@ You only need a modern web browser (Chrome, Firefox, Edge, etc.).
 
 ---
 
+
+## 🚀 Live Demo
+
+[![Live Demo](https://img.shields.io/badge/Launch%20Demo-555555?style=for-the-badge&logo=github)](https://futyx.github.io/Shunting-Yard-Calculator/)
+
+---
+
 ## 🤝 Contributing
 
 We welcome contributions, bug reports, and suggestions! If you find an issue or have an idea for a new feature, please open an **Issue** or submit a **Pull Request**.
