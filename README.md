@@ -1,6 +1,6 @@
-# ⚛️ Stack-Calc: Advanced JavaScript Expression Parser
+# ⚛️ Shunting-Yard-Calculator: Advanced JavaScript Expression Parser
 
-This project is a fully functional calculator built with plain JavaScript, HTML, and CSS. Unlike basic calculators that rely on the JavaScript built-in eval() function, **Stack-Calc** uses advanced computer science algorithms to correctly process and solve complex mathematical expressions with proper operator precedence and parentheses.
+This project is a fully functional calculator built with plain JavaScript, HTML, and CSS. Unlike basic calculators that rely on the JavaScript built-in eval() function, **Shunting-Yard-Calculator** uses advanced computer science algorithms to correctly process and solve complex mathematical expressions with proper operator precedence and parentheses.
 
 ---
 
@@ -49,7 +49,7 @@ You only need a modern web browser (Chrome, Firefox, Edge, etc.).
 
 1.  **Clone the Repository:**
     ```bash
-    git clone [https://github.com/YourUsername/Stack-Calc.git](https://github.com/YourUsername/Stack-Calc.git)
+    git clone [https://github.com/Futyx/Shunting-Yard-Calculator.git](https://github.com/Futyx/Shunting-Yard-Calculator.git)
     ```
 2.  **Navigate to the Directory:**
     ```bash
